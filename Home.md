@@ -1,10 +1,11 @@
-1. [JSP개발] 회원가입 DB연동
+### 1. [JSP개발] 회원가입 DB연동
 http://all-record.tistory.com/114
 
-2. Git, 가장 쉽게 사용하기 
+### 2. Git, 가장 쉽게 사용하기 
 https://tmondev.blog.me/220759303637
 
-3. mysql jdbc 연동
+### 3. mysql jdbc 연동 
+
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.ResultSet;
@@ -19,3 +20,6 @@ public class DBA {
   //databasename에는 접속하려는 database의 name을 입력해줍니다.
   static final String USERNAME = "knu"; // DB ID
   static final String PASSWORD = "comp322"; // DB Password
+> 
+
+ 
