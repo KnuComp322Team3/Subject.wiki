@@ -24,3 +24,6 @@ public class DBA {
 
 ### 4. 로그인 세션 유지
  http://blog.naver.com/PostView.nhn?blogId=ndb796&logNo=220639529942&parentCategoryNo=33&categoryNo=&viewDate=&isShowPopularPosts=true&from=search
+
+###5. 세션 유지
+http://hyeonstorage.tistory.com/125
