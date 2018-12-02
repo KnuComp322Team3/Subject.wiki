@@ -22,4 +22,5 @@ public class DBA {
   static final String PASSWORD = "comp322"; // DB Password
 > 
 
- 
+### 4. 로그인 세션 유지
+ http://blog.naver.com/PostView.nhn?blogId=ndb796&logNo=220639529942&parentCategoryNo=33&categoryNo=&viewDate=&isShowPopularPosts=true&from=search
